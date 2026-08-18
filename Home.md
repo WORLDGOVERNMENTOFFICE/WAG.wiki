@@ -1,4 +1,4 @@
-Welcome to the WAG wiki
+Welcome to the World Airline Group Inc.(WAG) wiki
 <br>
 <br>****World Airline Group Inc.
 <br>世界航空集团股份有限公司****
