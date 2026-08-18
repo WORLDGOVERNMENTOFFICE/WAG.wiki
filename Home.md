@@ -4,7 +4,7 @@ Welcome to the WAG wiki
 <br>世界航空集团股份有限公司****
 <br>[www.wag.ltd](https://www.wag.ltd)
 <br>World Airlines (China) Limited
-<br>****航空（中国）股份有限公司****
+<br>****世界航空（中国）股份有限公司****
 <br>[www.worldairlins.cn](https://www.worldairlines.cn)
 <br>
 <br>ceo@wag.ltd
