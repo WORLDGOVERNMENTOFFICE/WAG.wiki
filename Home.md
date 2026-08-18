@@ -11,4 +11,4 @@ Welcome to the WAG wiki
 <br>F:+1 646 810 8755
 <br>228 Park Ave S,PMB70458,
 <br>New York,10003,NY
-<br>UNITED STATES
+<br>United States
